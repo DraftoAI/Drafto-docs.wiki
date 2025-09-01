@@ -6,7 +6,7 @@ Backend (Python + Flask)
 - Business logic layering (Clean/Hexagonal), service + repository abstractions, background jobs (Azure Functions).
 - Data access: Azure Storage (Blobs & Tables): Blob for object storage (versioning, soft delete, lifecycle policies); Table for key–attribute entities with careful partition/row key design
 - Security: input sanitization, output encoding, JWT/OIDC validation, RBAC/ABAC, secrets via Key Vault.
-- Testing: unit, contract (pact), integration, e2e smokeб test data factories.
+- Testing: unit, contract (pact), integration, e2e smoke test data factories.
 - Deliverables: API spec (OpenAPI), service contracts, test suites + coverage reports, performance profile, runbooks.
 
 Azure Cloud Architecture
@@ -120,3 +120,47 @@ MTTD - Mean Time to Detect (≤ 5 min: alert → ack)
 - Why: Speed of detection/response.
   
 </details>
+
+Security & Compliance
+
+* High/Critical vuln remediation: ≤ 7 days; Medium: ≤ 30 days.
+
+* Secrets sprawl: 0 hard-coded secrets (scans pass).
+
+* GDPR:
+
+> * Completed DPIA/RoPA: 100% before go-live.
+
+> * DSR response time: ≤ 30 days (target ≤ 7).
+
+> * Data retention compliance: ≥ 98% (expired records purged on schedule).
+
+> * PII in logs: 0 confirmed incidents/quarter.
+
+* Access reviews (RBAC): 100% quarterly completion.
+
+FinOps / Cost
+
+Cost per 1k requests (backend+infra): tracked monthly with ±10% variance vs. budget.
+
+Idle resource waste: ≤ 5% of monthly spend.
+
+Autoscale efficiency (avg CPU 40–70%, memory 50–80% under load).
+
+Observability & Process
+
+Alert quality: ≥ 80% actionable (low noise); false-positive ratio ≤ 20%.
+
+Post-mortems completed with actions: 100% for sev-1/2; action closure ≤ 30 days.
+
+Documentation freshness: key docs updated within 7 days of change.
+
+AI-specific
+
+Content filter block rate vs. true positives: precision ≥ 0.9.
+
+Latency p95 (LLM endpoint): ≤ 1.2 s for typical prompts.
+
+Cost per successful generation: tracked; variance ≤ ±15% vs. target.
+
+Offline eval pass rate on golden set: ≥ target threshold (define per use case).
