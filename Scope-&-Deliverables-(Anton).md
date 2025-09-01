@@ -12,7 +12,7 @@ Backend (Python + Flask)
 Azure Cloud Architecture
 
 - Resource topology: resource groups per env, naming/ tagging standard, hub-spoke networking, private endpoints/Private Link, NSGs.
-- Platform services: App Service / Container Apps / AKS (pick 1), Azure SQL/Postgres, Storage (Blob), Redis, Service Bus/Event Grid, Front Door/WAF, CDN.
+- Platform services: App Service (potential AKS), Azure Storage (Blob, Table), Redis (Cache), Service Bus/Event Grid, Front Door/WAF, CDN.
 - Identity & access: Entra ID (AAD), Managed Identities, least-privilege RBAC.
 - Reliability: multi-AZ, backup/restore, DR plan with RPO/RTO, autoscaling.
 - Deliverables: architecture diagram, environment matrix, DR plan, capacity plan.
