@@ -1,5 +1,3 @@
-
-<img width="360" height="360" alt="drafto_logo_mini" src="https://github.com/user-attachments/assets/3bb8c53f-644e-4525-ad0a-5f06a1be5bb9" />
 ### Scope & Deliverables
 
 Backend (Python + Flask)
