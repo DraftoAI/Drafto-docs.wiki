@@ -1,6 +1,6 @@
-### Scope & Deliverables
+## Backend (Python + Flask)
 
-Backend (Python + Flask)
+### Scope
 
 - Design and implement REST APIs (OpenAPI-first), Flask blueprints, request validation, rate-limiting, pagination, idempotency.
 - Business logic layering (Clean/Hexagonal), service + repository abstractions, background jobs (Azure Functions).
@@ -9,26 +9,54 @@ Backend (Python + Flask)
 - Testing: unit, contract (pact), integration, e2e smoke test data factories.
 - Deliverables: API spec (OpenAPI), service contracts, test suites + coverage reports, performance profile, runbooks.
 
-Azure Cloud Architecture
+### Deliverables
+
+- OpenAPI specification and service contracts.
+- Runbooks (operate/debug).
+- Error response templates and API versioning guidelines.
+
+## Azure Cloud Architecture
+
+### Scope
 
 - Resource topology: resource groups per env, naming/ tagging standard, hub-spoke networking, private endpoints/Private Link, NSGs.
-- Platform services: App Service (potential AKS), Azure Storage (Blob, Table), Redis (Cache), Service Bus/Event Grid, Front Door/WAF, CDN.
+- Platform services: Web Static App, App Service (potential AKS), Azure Storage (Blob, Table), Azure AI Factory (OpenAI models), Redis (Cache), Service Bus/Event Grid, Front Door/WAF, CDN.
 - Identity & access: Entra ID (AAD), Managed Identities, least-privilege RBAC.
 - Reliability: multi-AZ, backup/restore, DR plan with RPO/RTO, autoscaling.
 - Deliverables: architecture diagram, environment matrix, DR plan, capacity plan.
 
-CI/CD & DevOps
+### Deliverables
+
+- Architecture diagram; environment matrix; capacity plan.
+- DR plan with RPO/RTO targets.
+
+## CI/CD & DevOps
+
+### Scope
 
 - Pipelines (GitHub Actions/Azure DevOps): build → test → scan → package → deploy (blue-green/canary).
 - Quality gates: lint (black, isort, flake8), type checks (mypy), SAST/DAST/dep scanning, license checks.
 - Release mgmt: semantic versioning, changelogs, feature flags, rollback playbook.
-- Deliverables: pipeline YAMLs, artifact versioning policy, release notes template, rollback + hotfix SOP.
+- Environment configuration, secrets/variables
 
-Observability & Operations
+### Deliverables 
+
+- Pipeline YAMLs, artifact versioning policy.
+- Release notes template, rollback + hotfix SOP.
+- Security scan reports and SBOM per release.
+
+## Observability & Operations
+
+### Scope
 
 - Logging (structured JSON), metrics (RED & USE), tracing (W3C tracecontext) via Azure Monitor + App Insights + Log Analytics.
 - SLOs/SLA, alerting (paging/severity matrix), on-call rotation, incident response & post-mortems.
-- Deliverables: dashboards, SLO doc, alert runbooks, incident templates.
+- Dashboards for engineering, SRE, and business, operations change log.
+
+### Deliverables
+
+- Dashboard set; SLO document; alert runbooks.
+- Incident and postmortem templates; on-call policies.
 
 Security & DSGVO/GDPR
 
